@@ -1,0 +1,29 @@
+{
+  "name": "chati-demo-server",
+  "version": "1.0.0",
+  "description": "Demo WebSocket server for Chati Flutter chat application",
+  "main": "demo_server.js",
+  "scripts": {
+    "start": "node demo_server.js",
+    "dev": "nodemon demo_server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "websocket",
+    "chat",
+    "demo",
+    "server",
+    "nodejs"
+  ],
+  "author": "Chati Demo",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.14.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
